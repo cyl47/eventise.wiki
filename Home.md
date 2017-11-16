@@ -1,6 +1,6 @@
 Welcome to the eventize wiki!
 
-#Eventize Proposal
+# Eventize Proposal
 
 [Eventize Heroku]() (this link doesn't work yet :P)
 
