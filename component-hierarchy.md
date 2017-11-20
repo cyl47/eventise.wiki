@@ -20,7 +20,6 @@
 ## Categories
 
 * `CategoriesContainer` + `Categories`
-  * Route: `/`
   * State: `categories`
   * Components:
     * `CategoryItem`
@@ -29,15 +28,15 @@
 ## Session
 
 *  `SessionFormContainer` + `SessionForm`
-  * Route: `/#/`
   * State: `errors.login`
 
 ## EventIndex
 
+* Route: `/#/`
+
 ### EventSearchBox
 
 * `EventSearchBoxContainer` + `EventSearchBox`
-  * Route: `/#/`
   * State: `ui`
   * Components:
     * EventSearchItem
@@ -46,7 +45,6 @@
 ### UserEvent
 
 * `UserEventContainer` + `UserEvent`
-  * Route: `/#/`
   * State: `events`, `users`
   * Components:
     * `UserEventItem`
@@ -57,7 +55,6 @@
 ### EventList
 
 * `EventListContainer` + `EventList`
-  * Route: `/#/`
   * State: `events`
   * Components:
     * `EventIndexItem`
@@ -66,7 +63,7 @@
 ## EventItem
 
 * `EventItemsContainer` + `EventItems`
-  * Route: `/#/:eventId`
+  * Route: `/#/events/:eventId/`
   * State: `events`, `tickets`
   * Components:
     * `EventItemDetail`
@@ -83,7 +80,7 @@
 ## EventSearch
 
 * `EventSearchIndexContainer` + `EventSearchIndex`
-  * Route: `/#/browse`
+  * Route: `/#/search/`
   * State: `ui`
   * Components:
     * EventSearchItem
@@ -92,7 +89,7 @@
 ## EventForm
 
 * `EventFormContainer` + `EventForm`
-  * Route: `/#/create`
+  * Route: `/#/events/new/`
   * State: `errors.eventForm`
 
 ## UserDashboard
