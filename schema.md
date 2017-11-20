@@ -63,7 +63,7 @@
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `category_id`     | integer   | not null, unique               |
+| `category_id`     | integer   | not null, indexed, foreign key |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
