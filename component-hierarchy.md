@@ -34,9 +34,9 @@
 
 * Route: `/#/`
 
-### EventSearchBox
+### EventSearchForm
 
-* `EventSearchBoxContainer` + `EventSearchBox`
+* `EventSearchFormContainer` + `EventSearchForm`
   * State: `ui`
   * Components:
     * EventSearchItem
