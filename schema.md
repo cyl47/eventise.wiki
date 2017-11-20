@@ -19,6 +19,8 @@
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
 | `location`        | string    | not null                       |
+| `lat`             | float     | not null                       |
+| `lng`             | float     | not null                       |
 | `image_url`       | string    | not null                       |
 | `event_date`      | array     | not null, default: [ ]         |
 | `organizer_id`    | integer   | not null, indexed, foreign key |
