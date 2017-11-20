@@ -34,7 +34,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## tickets
+## `tickets`
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
