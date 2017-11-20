@@ -34,15 +34,6 @@
 
 ## EventIndex
 
-### EventList
-
-* `EventListContainer` + `EventList`
-  * Route: `/#/`
-  * State: `events`
-  * Components:
-    * `EventIndexItem`
-      * State: `events[:id]`, `ui`
-
 ### EventSearchBox
 
 * `EventSearchBoxContainer` + `EventSearchBox`
@@ -63,13 +54,22 @@
 
 **Note:** A section containing all upcoming events will appear when a user is logged in.
 
+### EventList
+
+* `EventListContainer` + `EventList`
+  * Route: `/#/`
+  * State: `events`
+  * Components:
+    * `EventIndexItem`
+      * State: `events[:id]`, `ui`
+
 ## EventItem
 
 * `EventItemsContainer` + `EventItems`
   * Route: `/#/:eventId`
   * State: `events`, `tickets`
   * Components:
-    * `UserEventsItem`
+    * `EventItemDetail`
       * State: `events[:id]`, `events.tickets[:id]`, `ui`
 
 ### Ticket
@@ -88,6 +88,12 @@
   * Components:
     * EventSearchItem
     * State: none (will be made with separate ajax)
+
+## EventForm
+
+* `EventFormContainer` + `EventForm`
+  * Route: `/#/create`
+  * State: `errors.eventForm`
 
 ## UserDashboard
 
