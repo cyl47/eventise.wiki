@@ -10,14 +10,15 @@
 
 ---
 
-### NavBar
+## NavBar
 
 * `NavBar`
     * Components:
       * NavItemsContainer + NavItems
         * State: `session`
 
-### `Categories`
+## Categories
+
 * `CategoriesContainer` + `Categories`
   * Route: `/`
   * State: `categories`
@@ -25,15 +26,15 @@
     * `CategoryItem`
       * State: `categories[:id]`, `ui`
 
-### Session
+## Session
 
 *  `SessionFormContainer` + `SessionForm`
   * Route: `/#/`
   * State: `errors.login`
 
-### Events
+## Events
 
-#### EventIndex
+### EventIndex
 
 * `EventIndexContainer` + `EventIndex`
   * Route: `/`
@@ -42,7 +43,7 @@
     * `EventIndexItem`
       * State: `events[:id]`, `ui`
 
-#### EventSearchBox
+### EventSearchBox
 
 *  `EventSearchBoxContainer` + `EventSearchBox`
 *  Route: `/#/`
@@ -51,7 +52,7 @@
   *  EventSearchItem
   *  State: none (will be made with separate ajax)
 
-#### UserEvent
+### UserEvent
 
 * `UserEventContainer` + `UserEvent`
   * Route: `/#/`
@@ -62,13 +63,20 @@
 
 **Note:** A section containing all upcoming events will appear when a user is logged in.
 
-### EventItems
+## EventItem
 
 * `EventItemsContainer` + `EventItems`
-  * Route: `/#/`
+  * Route: `/#/:eventId`
   * State: `events`, `tickets`
   * Components:
     * `UserEventsItem`
-      * State: `events[:id]`, `tickets[:id]`, `ui`
+      * State: `events[:id]`, `events.tickets[:id]`, `ui`
 
+## Ticket
+
+* `TicketContainer` + `Ticket`
+  * State: `tickets`
+  * Components:
+    * `TicketItem`
+      * State: `events.tickets[:id]`, `ui`
 
