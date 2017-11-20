@@ -3,3 +3,7 @@
 ## Landing Page
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_landing_page1.png)
+
+## Session Form
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_session_form.png)
