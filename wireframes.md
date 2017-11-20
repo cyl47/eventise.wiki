@@ -15,3 +15,7 @@
 ## Event Index
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_items.png)
+
+## Event Detail
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_item_detail.png)
