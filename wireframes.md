@@ -7,3 +7,7 @@
 ## Session Form
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_session_form.png)
+
+## Catagories
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_catagories_sidebar.png)
