@@ -48,12 +48,22 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `catagories`
+## `categories`
+
+| column name         | data type | details                        |
+| ------------------- |:---------:| ------------------------------:|
+| `id`                | integer   | not null, primary key          |
+| `name`              | string    | not null, unique               |
+| `categorization_id` | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+## `categorization`
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `name`            | string    | not null                       |
+| `category_id`     | integer   | not null, unique               |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
