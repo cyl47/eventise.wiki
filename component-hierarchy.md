@@ -37,7 +37,7 @@
 ### EventIndex
 
 * `EventIndexContainer` + `EventIndex`
-  * Route: `/`
+  * Route: `/#/`
   * State: `events`
   * Components:
     * `EventIndexItem`
@@ -45,12 +45,12 @@
 
 ### EventSearchBox
 
-*  `EventSearchBoxContainer` + `EventSearchBox`
-*  Route: `/#/`
-*  State: `ui`
-*  Components:
-  *  EventSearchItem
-  *  State: none (will be made with separate ajax)
+* `EventSearchBoxContainer` + `EventSearchBox`
+  * Route: `/#/`
+  * State: `ui`
+  * Components:
+    * EventSearchItem
+    * State: none (will be made with separate ajax)
 
 ### UserEvent
 
@@ -72,7 +72,7 @@
     * `UserEventsItem`
       * State: `events[:id]`, `events.tickets[:id]`, `ui`
 
-## Ticket
+### Ticket
 
 * `TicketContainer` + `Ticket`
   * State: `tickets`
@@ -80,3 +80,26 @@
     * `TicketItem`
       * State: `events.tickets[:id]`, `ui`
 
+## EventSearch
+
+* `EventSearchIndexContainer` + `EventSearchIndex`
+  * Route: `/#/browse`
+  * State: `ui`
+  * Components:
+    * EventSearchItem
+    * State: none (will be made with separate ajax)
+
+## UserDashboard
+
+* `UserDashboardContainer` + `UserDashboard`
+  * Route: `/#/dashboard/`
+  * State: `users`, `events`
+  * Components:
+    * `UserEventItem`
+      * State: `user.events[:id]`, `ui`
+
+* `UserProfileContainer` + `UserProfile`
+  * Route: `/#/users/:userId`
+  * State: `users`
+  * Components:
+      * State: `users[:id]`, `ui`
