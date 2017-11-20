@@ -19,7 +19,8 @@
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
 | `location`        | string    | not null                       |
-| `datetime`        | array     | not null, default: [ ]         |
+| `image_url`       | string    | not null                       |
+| `event_date`      | array     | not null, default: [ ]         |
 | `organizer_id`    | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -48,22 +49,22 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `categories`
+## `event_types`
 
 | column name         | data type | details                        |
 | ------------------- |:---------:| ------------------------------:|
 | `id`                | integer   | not null, primary key          |
 | `name`              | string    | not null, unique               |
-| `categorization_id` | integer   | not null, indexed, foreign key |
+| `categories_id`     | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
-## `categorization`
+## `categories`
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `category_id`     | integer   | not null, indexed, foreign key |
+| `event_type_id`   | integer   | not null, indexed, foreign key |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
