@@ -1,0 +1,47 @@
+# Routes
+
+## HTML
+
+`GET /StaticPagesController#root`
+
+## API Endpoints
+
+### `users`
+
+* `GET /api/users` - returns the user information for the User Search feature
+* `POST /api/users` - sign up
+* `PATCH /api/users/:id` - edit user's profile
+
+### `session`
+
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+
+### `events`
+
+* `GET /api/events` - returns relevant events (filtered by data/params)
+* `GET /api/event/:id` - returns event
+* `POST /api/events` - creates an event
+* `PATCH /api/events/:id` - edit an event
+* `DELETE /api/events/:id` - remove an event
+
+### `tickets`
+
+* `POST /api/tickets` - create a ticket
+* `DELETE /api/tickets/:id` - remove a ticket
+
+### `categories`
+
+* `GET /api/categories` - returns all categories
+
+## Frontend Routes
+
+* `/` - search form + event list, landing page
+* `/login`
+* `/signup`
+* `/dashboard` - user's dashboard, show all saved & organized items, only for logged in user
+* `/users/:userId` - user profile
+* `/events/new` - create a chirp
+* `/events/:eventId` - chirp show
+* `/events/:eventId/edit` - update a chirp
+* `/search/` - show search results
