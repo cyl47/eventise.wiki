@@ -1,6 +1,6 @@
 # MVP List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Eventize, a Eventbrite clone, is a event management platform that allows attendees to find and purchase tickets from organizers who promote and sell them. 
 
 1. New account creation, login, and guest/demo login
 
@@ -14,6 +14,7 @@ Users can create, view (index and show), and edit chirps
 Adequate styling
 Smooth, bug-free navigation
 Adequate and appropriate seeds to demonstrate the feature
+
 5. Likes
 
 Users can 'like' chirps, the like count is displayed for each chirp
