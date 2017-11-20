@@ -18,7 +18,7 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
-| `location`        | string    | not null                       |
+| `location`        | array     | not null, default: [ ]         |
 | `lat`             | float     | not null                       |
 | `lng`             | float     | not null                       |
 | `image_url`       | string    | not null                       |
