@@ -13,13 +13,57 @@
 
 ## `events`
 
-| column name       | data type | details                   |
-| ----------------- |:---------:| -------------------------:|
-| `id`              | integer   | not null, primary key     |
-| `title`           | string    | not null                  |
-| `description`     | text      | not null                  |
-| `location`        | string    | not null                  |
-| `datetime`        | array     | not null, default: [ ]    |
-| `organizer_id`    | string    | not null                  |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `title`           | string    | not null                       |
+| `description`     | text      | not null                       |
+| `location`        | string    | not null                       |
+| `datetime`        | array     | not null, default: [ ]         |
+| `organizer_id`    | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `attendances`
+
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `event_id`        | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## tickets
+
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `paid_type`       | boolean   | not null, default: false       |
+| `title`           | string    | not null                       |
+| `description`     | text      |                                |
+| `price`           | integer   |                                |
+| `quantity`        | integer   |                                |
+| `event_id`        | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `catagories`
+
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `event_id`        | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `bookmarks`
+
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `event_id`        | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
