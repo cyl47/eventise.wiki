@@ -61,7 +61,7 @@
   session: {
     id: 57,
     email: "lcheung@abc.com",
-    firstname: "Liddy"
+    firstname: "Lily"
   }
 }
 ```
