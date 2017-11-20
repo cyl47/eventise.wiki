@@ -60,7 +60,7 @@
   },
   session: {
     id: 57,
-    email: "lcheung@abc.com",
+    email: "lche@abc.com",
     firstname: "Lily"
   }
 }
