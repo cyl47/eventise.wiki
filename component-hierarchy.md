@@ -32,11 +32,11 @@
   * Route: `/#/`
   * State: `errors.login`
 
-## Events
+## EventIndex
 
-### EventIndex
+### EventList
 
-* `EventIndexContainer` + `EventIndex`
+* `EventListContainer` + `EventList`
   * Route: `/#/`
   * State: `events`
   * Components:
