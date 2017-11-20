@@ -17,18 +17,58 @@
       * NavItemsContainer + NavItems
         * State: `session`
 
-**Note:** All other components are rendered inside of `MainPage`
+### `Categories`
+* `CategoriesContainer` + `Categories`
+  * Route: `/`
+  * State: `categories`
+  * Components:
+    * `CategoryItem`
+      * State: `categories[:id]`, `ui`
+
+### Session
+
+*  `SessionFormContainer` + `SessionForm`
+  * Route: `/#/`
+  * State: `errors.login`
 
 ### Events
+
+#### EventIndex
 
 * `EventIndexContainer` + `EventIndex`
   * Route: `/`
   * State: `events`
   * Components:
     * `EventIndexItem`
-      * State: `events[:id], events[`
+      * State: `events[:id]`, `ui`
 
+#### EventSearchBox
 
+*  `EventSearchBoxContainer` + `EventSearchBox`
+*  Route: `/#/`
+*  State: `ui`
+*  Components:
+  *  EventSearchItem
+  *  State: none (will be made with separate ajax)
 
+#### UserEvent
+
+* `UserEventContainer` + `UserEvent`
+  * Route: `/#/`
+  * State: `events`, `users`
+  * Components:
+    * `UserEventItem`
+      * State: `events[:id]`, `users[:id]`, `ui`
+
+**Note:** A section containing all upcoming events will appear when a user is logged in.
+
+### EventItems
+
+* `EventItemsContainer` + `EventItems`
+  * Route: `/#/`
+  * State: `events`, `tickets`
+  * Components:
+    * `UserEventsItem`
+      * State: `events[:id]`, `tickets[:id]`, `ui`
 
 
