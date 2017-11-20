@@ -11,3 +11,7 @@
 ## Catagories
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_catagories_sidebar.png)
+
+## Event Index
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_items.png)
