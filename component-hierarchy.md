@@ -8,6 +8,9 @@
     * `Categories`
     * `Session`
     * `MainPage`
+      * `EventIndex`
+      * `EventDetail`
+      * `UserDashboard`
     * `Footer`
 
 ---
@@ -64,9 +67,9 @@
     * `EventIndexItem`
       * State: `events[:id]`, `ui`
 
-## EventItem
+## EventDetail
 
-* `EventItemsContainer` + `EventItems`
+* `EventDetailContainer` + `EventDetail`
   * Route: `/#/events/:eventId/`
   * State: `events`, `tickets`
 
