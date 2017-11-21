@@ -25,3 +25,13 @@
 ## Event Detail
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_detail.png)
+
+## Ticket
+
+### Ticket List
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_ticket_list.png)
+
+### Ticket Form
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_ticket_form.png)
