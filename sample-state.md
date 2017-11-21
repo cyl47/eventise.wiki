@@ -77,25 +77,7 @@
         id: 11,
         email: "jsmith@gmail.com",
         firstname: "John",
-        lastname: "Smith",
-        saved_events: [1, 2],
-        orders: [100, 102]
-      }
-      23: {
-        id: 23,
-        email: "liddylaura@hotmail.com",
-        firstname: "Liddy",
-        lastname: "Laura",
-        saved_events: [2],
-        orders: []
-      },
-      25: {
-        id: 25,
-        email: "willsin89@today.io",
-        firstname: "Will",
-        lastname: "Smith",
-        saved_events: [],
-        orders: [201, 392, 458]
+        lastname: "Smith"
       }
     }
     orders: {
@@ -118,8 +100,10 @@
   session: {
     currentUser: {
        id: 57,
-       email: "lche@abc.com",
-       firstname: "Lily"
+        email: "lche@abc.com",
+        firstname: "Lily",
+        saved_events: [1, 2],
+        orders: [100, 102]
     }
   }
 }
