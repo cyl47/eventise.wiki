@@ -27,7 +27,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `ticket_orders` (joint table)
+## `orders` (joint table)
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
