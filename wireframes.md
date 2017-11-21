@@ -4,7 +4,7 @@
 
 ### Event Search Form
 
-![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_search_form.png)
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_search_form.png)
 
 ### User Event
 
