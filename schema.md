@@ -45,7 +45,6 @@
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
 | `type`            | string    | not null                       |
-| `title`           | string    | not null                       |
 | `description`     | text      |                                |
 | `price`           | integer   |                                |
 | `quantity`        | integer   |                                |
