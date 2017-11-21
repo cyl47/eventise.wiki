@@ -1,21 +1,27 @@
 # Wireframes
 
-## Landing Page
+## Event Index (Landing Page)
 
-![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_landing_page1.png)
+### Event Search Form
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_search_form.png)
+
+### User Event
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_user_event.png)
+
+### Event Index Item
+
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_index_item.png)
 
 ## Session Form
 
 ![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_session_form.png)
 
-## Catagories
+## Catagory
 
-![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_catagories_sidebar.png)
-
-## Event Index
-
-![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_items.png)
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_catagory.png)
 
 ## Event Detail
 
-![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_item_detail.png)
+![](https://github.com/cylinda47/eventize/blob/master/wiki/eventize_event_detail.png)
