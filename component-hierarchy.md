@@ -32,7 +32,7 @@
 *  `SessionFormContainer` + `SessionForm`
   * State: `errors.login`
 
-**Note:** The following components are rendered inside of MainPage
+**Note:** The following components are rendered inside of `MainPage`
 
 ## EventIndex
 
