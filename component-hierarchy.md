@@ -23,9 +23,9 @@
       * NavBarContainer + NavBar
         * State: `session`
 
-## Categories
+## Category
 
-* `CategoriesContainer` + `Categories`
+* `CategoryContainer` + `Category`
   * State: `categories`
   * Components:
     * `CategoryItem`
