@@ -61,7 +61,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `categorization` (join table)
+## `categorizations` (joint table)
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
