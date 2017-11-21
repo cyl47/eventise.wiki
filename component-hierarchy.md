@@ -84,7 +84,7 @@
     * `TicketItem`
       * State: `events.tickets[:id]`, `ui`
 
-### TicketPurchaseForm
+### TicketForm
 
 * `TicketFormContainer` + `TicketForm`
   * State: `errors.ticketForm`
