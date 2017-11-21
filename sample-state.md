@@ -116,9 +116,11 @@
     eventForm: ["Event title cannot be blank"],
   },
   session: {
-    id: 57,
-    email: "lche@abc.com",
-    firstname: "Lily"
+    currentUser: {
+       id: 57,
+       email: "lche@abc.com",
+       firstname: "Lily"
+    }
   }
 }
 ```
