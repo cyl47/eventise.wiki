@@ -44,7 +44,7 @@
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `type`            | string    | not null                       |
+| `name`            | string    | not null                       |
 | `description`     | text      |                                |
 | `price`           | integer   |                                |
 | `quantity`        | integer   |                                |
