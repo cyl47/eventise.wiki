@@ -10,6 +10,7 @@
     * `MainPage`
       * `EventIndex`
       * `EventDetail`
+      * `Ticket`
       * `UserDashboard`
     * `Footer`
 
@@ -108,11 +109,15 @@
 
 * `/#/dashboard/`
 
+### UserEvents
+
 * `UserEventsContainer` + `UserEvents`
   * State: `users`, `events`
   * Components:
     * `UserEventItem`
       * State: `user.events[:id]`, `ui`
+
+### UserProfile
 
 * `UserProfileContainer` + `UserProfile`
   * State: `users`
