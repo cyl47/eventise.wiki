@@ -65,17 +65,22 @@
 * `EventItemsContainer` + `EventItems`
   * Route: `/#/events/:eventId/`
   * State: `events`, `tickets`
-  * Components:
-    * `EventItemDetail`
-      * State: `events[:id]`, `events.tickets[:id]`, `ui`
 
-### Ticket
+## Ticket
 
-* `TicketContainer` + `Ticket`
+### TicketList
+
+* `TicketListContainer` + `TicketList`
   * State: `tickets`
   * Components:
     * `TicketItem`
       * State: `events.tickets[:id]`, `ui`
+
+### TicketPurchaseForm
+
+* `TicketFormContainer` + `TicketForm`
+  * State: `errors.ticketForm`
+  * Routes: `events/:eventId/tickets/:ticketId/`
 
 ## EventSearch
 
