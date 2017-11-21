@@ -41,7 +41,7 @@
 * `/signup`
 * `/dashboard` - user's dashboard, show all saved & organized items, only for logged in user
 * `/users/:userId` - user profile
-* `/events/new` - create a chirp
-* `/events/:eventId` - chirp show
-* `/events/:eventId/edit` - update a chirp
+* `/events/new` - create a new event
+* `/events/:eventId` - show an event
+* `/events/:eventId/edit` - update an event
 * `/search/` - show search results
