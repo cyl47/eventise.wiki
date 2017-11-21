@@ -15,7 +15,9 @@
         organizer_id: 11,
         event_date: ["2017-12-23 00:00:00", "2017-12-24 00:00:00"],
         // current_user_saves allows us to know whether to post or delete a user's bookmark of the event!
-        current_user_saves: false
+        current_user_saves: false,
+        tickets: [2, 3, 4]
+        categories: [1]
       },
       2: {
         id: 2,
@@ -27,28 +29,83 @@
         image_url: "https://cdn.pixabay.com/photo/2017/11/05/23/19/events-229107_542_806.jpg",
         organizer_id: 23,
         event_date: ["2017-11-24 00:00:00", "2017-11-25 00:00:00"],
-        current_user_saves: true
+        current_user_saves: true,
+        tickets: [5],
+        categories: [2, 3]
       }
     },
+    tickets: {
+      2: {
+        id: 2,
+        name: "12/24 Fri Gen Adult (13+)",
+        description: "Adult General Admission",
+        price: 30,
+        quantity: 100,
+        event_id: 1
+      },
+      3: {
+        id: 3,
+        name: "12/24 Fri Gen Adult (5-12)",
+        description: "Child General Admission",
+        price: 15,
+        quantity: 100,
+        event_id: 1
+      },
+      4: {
+        id: 4,
+        name: "12/24 Fri Gen Elderly (13+)",
+        description: "Elderly General Admission",
+        price: 20,
+        quantity: 100,
+        event_id: 1
+      },
+    categories: {
+      1: {
+        id: 1,
+        name: "Music"
+      },
+      2: {
+        id: 2,
+        name: "Art"
+      },
+      3: {
+        id: 3,
+        name: "Classes"
+      },
     users: {
       11: {
         id: 11,
         email: "jsmith@gmail.com",
         firstname: "John",
-        lastname: "Smith"
+        lastname: "Smith",
+        saved_events: [1, 2],
+        orders: [100, 102]
       }
       23: {
         id: 23,
         email: "liddylaura@hotmail.com",
         firstname: "Liddy",
-        lastname: "Laura"
+        lastname: "Laura",
+        saved_events: [2],
+        orders: []
       },
       25: {
         id: 25,
         email: "willsin89@today.io",
         firstname: "Will",
-        lastname: "Smith"
+        lastname: "Smith",
+        saved_events: [],
+        orders: [201, 392, 458]
       }
+    }
+    orders: {
+      1: {
+        id: 102,
+        purchaser_id: 11,
+        ticket_id: 2,
+        quantity: 3,
+        event_id: 1
+      },
     }
   },
   ui: {
