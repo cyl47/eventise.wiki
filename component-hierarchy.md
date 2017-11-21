@@ -14,7 +14,7 @@
 
 * `NavBar`
     * Components:
-      * NavItemsContainer + NavItems
+      * NavBarContainer + NavBar
         * State: `session`
 
 ## Categories
