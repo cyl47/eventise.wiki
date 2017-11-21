@@ -106,15 +106,15 @@
 
 ## UserDashboard
 
-* `UserDashboardContainer` + `UserDashboard`
-  * Route: `/#/dashboard/`
+* `/#/dashboard/`
+
+* `UserEventsContainer` + `UserEvents`
   * State: `users`, `events`
   * Components:
     * `UserEventItem`
       * State: `user.events[:id]`, `ui`
 
 * `UserProfileContainer` + `UserProfile`
-  * Route: `/#/users/:userId`
   * State: `users`
   * Components:
       * State: `users[:id]`, `ui`
