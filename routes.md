@@ -28,11 +28,18 @@
 ### `tickets`
 
 * `POST /api/tickets` - create a ticket
+* `PATCH /api/tickets/:id` - edit a ticket
 * `DELETE /api/tickets/:id` - remove a ticket
+
+### `orders`
+
+* `POST /api/orders` - create a ticket
+* `PATCH /api/orders/:id` - edit a ticket
+* `DELETE /api/orders/:id` - remove a ticket
 
 ### `categories`
 
-* `GET /api/categories` - returns all categories
+* `GET /api/categories/:name` - returns all categories
 
 ## Frontend Routes
 
@@ -40,7 +47,6 @@
 * `/login`
 * `/signup`
 * `/dashboard` - user's dashboard, show all saved & organized items, only for logged in user
-* `/users/:userId` - user profile
 * `/events/new` - create a new event
 * `/events/:eventId` - show an event
 * `/events/:eventId/edit` - update an event
