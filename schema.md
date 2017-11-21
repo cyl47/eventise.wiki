@@ -18,7 +18,7 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
 | `description`     | text      | not null                       |
-| `location`        | array     | not null, default: [ ]         |
+| `address`         | array     | not null, default: [ ]         |
 | `lat`             | float     | not null                       |
 | `lng`             | float     | not null                       |
 | `image_url`       | string    | not null                       |
@@ -27,22 +27,24 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `attendances`
+## `ticket_orders` (joint table)
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `attendant_id`    | integer   | not null, indexed, foreign key |
+| `purchaser_id`    | integer   | not null, indexed, foreign key |
+| `ticket_id`       | integer   | not null, indexed, foreign key |
+| `quantity`        | integer   | not null, indexed, foreign key |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `tickets`
+## `tickets` (created upon an event)
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `paid_type`       | boolean   | not null, default: false       |
+| `type`            | string    | not null                       |
 | `title`           | string    | not null                       |
 | `description`     | text      |                                |
 | `price`           | integer   |                                |
@@ -51,27 +53,17 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `event_types`
-
-| column name         | data type | details                        |
-| ------------------- |:---------:| ------------------------------:|
-| `id`                | integer   | not null, primary key          |
-| `name`              | string    | not null, unique               |
-| `categories_id`     | integer   | not null, indexed, foreign key |
-| `created_at`        | datetime  | not null                       |
-| `updated_at`        | datetime  | not null                       |
-
 ## `categories`
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
-| `event_type_id`   | integer   | not null, indexed, foreign key |
+| `name`            | integer   | not null, indexed, foreign key, restricted values |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-## `bookmarks`
+## `bookmarks` (joint table)
 
 | column name       | data type | details                        |
 | ----------------- |:---------:| ------------------------------:|
