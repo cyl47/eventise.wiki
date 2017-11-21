@@ -58,6 +58,15 @@
 | ----------------- |:---------:| ------------------------------:|
 | `id`              | integer   | not null, primary key          |
 | `name`            | integer   | not null, indexed, foreign key, restricted values |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `categorization` (join table)
+
+| column name       | data type | details                        |
+| ----------------- |:---------:| ------------------------------:|
+| `id`              | integer   | not null, primary key          |
+| `category_id`     | integer   | not null, indexed, foreign key, restricted values |
 | `event_id`        | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
