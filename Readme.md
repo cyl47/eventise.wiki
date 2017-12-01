@@ -22,36 +22,62 @@ Eventise allows a user to create new events, which can either be a conventional 
 * Allow adding/removing ticket options
 
 ![](http://g.recordit.co/ps3ok8WM5p.gif)
-### Technology: `transaction`
+
+### Code: `transaction`
 Since the form holds all information (event, ticket, category) that has its own table in the database and model in the backend, a `transaction` block is used to ensure the event (and its relatives) will only be created when all the data on all 3 sections are validated.
 
 ```javascript
-...
 Event.transaction do
    @event.save!
    @event.tickets = tickets_params.to_h.values.map do |ticket|
       ticket = Ticket.new(ticket)
-   end
-   @event.categories = params[:event][:category_names].map do |category_name|
-      category = Category.new(name: category_name)
-   end
-end
-...
+   ...
 ```
 The implementation of _nested attributes_
 
 ```javascript
-def event_params
    params.require(:event).permit(
+      tickets_attributes: [:id, :name, :price, :quantity, :event_id, :_destroy]
    ...
-   :organizer_id,
-   :organizer,
-   address: [],
-   category_names: [],
-   tickets_attributes: [:id, :name, :price, :quantity, :event_id, :_destroy]
-   )
-end
 ```
 
 ## Ticket Registration
 
+On event's detail show page, there is button linked to a pop-up ticket purchasing process, which displays a list of tickets and their remaining quantity. It also involves checks on the total price and quantity. A checkout summary and order confirmation will be displayed / redirected when action is triggered.
+
+![](http://g.recordit.co/v5mNPmRFXQ.gif)
+
+## User Authentication
+
+When user click login from navigation bar, a modal containing the signup/login form pops up. It is a togglable form which keeps track of user's input when on a different form.
+
+![](http://g.recordit.co/WIc1PqyP74.gif)
+
+### Library: `react-modal `
+
+## Event Display & Categories
+
+When hovering over Browse Events button, user is prompted to select from one of the pre-defined categories of events, and redirected to a page containing all events which contains the selected category tag.
+
+![](http://s3-us-west-1.amazonaws.com/eventise-dev/events/images/000/000/047/original/%E8%9E%A2%E5%B9%95%E6%88%AA%E5%9C%96_2017-12-01_14.41.34.png)
+
+# Future Expansion
+ 
+### Google map API
+An existing feature on Eventbrite. User should be able to narrow the range of search results by navigating the google map object on the page, or click on the marked location to view the individual event.
+### Event sharing
+An existing feature on Eventbrite. User should be able to share the event by email or on other social media.
+### Search/sort events based on venue and distance
+A feature currently not available on Eventbrite. Uer may commence a search for events with a specific venue in mind. Alternatively, if user enters her current address, events may be sorted beginning with those closest to the user.
+### Browse events based on category, event type, date and price
+An existing feature on Eventbrite.
+### Event recommendation based on events selected by the user / past events
+An existing feature on Eventbrite.
+### User interaction
+An existing feature on Eventbrite. User should be able to contact the event organiser.
+### Add to calendar
+An existing feature on Eventbrite.
+### Digital ticket management
+In some situations a user may end up not being able to attend an event. There should be a function to allow user to sell her ticket to another user registered on Eventise.
+### Provide data analytics to event organizer
+An event organizer should have access to real time data regarding the tickets sold and information of the attendants such as age group distribution, gender distribution etc.
